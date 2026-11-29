@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Bônus #2 — Áudio de Oração Infantil + 7 Cartões da Semana</title>
+  <style>
+    @page { size: A4 portrait; margin: 14mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #1e293b; background: #faf5ff; }
+    .no-print { background: #581c87; color: white; padding: 14px; text-align: center; font-size: 13px; position: sticky; top: 0; z-index: 50; }
+    .no-print button { background: #facc15; color: #000; font-weight: bold; border: none; padding: 8px 18px; border-radius: 9999px; margin-left: 10px; cursor: pointer; }
+    .audio-card { max-width: 820px; margin: 24px auto; background: #3b0764; color: white; border-radius: 24px; padding: 28px; box-shadow: 0 10px 25px rgba(88, 28, 135, 0.25); }
+    .audio-card h2 { font-size: 22px; margin-bottom: 8px; }
+    .audio-card p { font-size: 13px; color: #e9d5ff; margin-bottom: 18px; line-height: 1.5; }
+    audio { width: 100%; border-radius: 999px; }
+    .btn-download { display: inline-block; margin-top: 14px; background: #facc15; color: #0f172a; font-weight: 800; padding: 10px 20px; border-radius: 999px; text-decoration: none; font-size: 13px; }
+    .container { max-width: 820px; margin: 0 auto; }
+    .page-a4 { background: white; width: 100%; min-height: 270mm; padding: 12mm; page-break-after: always; border: 1px solid #e2e8f0; margin-bottom: 20px; }
+    .grid-cartoes { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 10px; }
+    .cartao { border: 2px dashed #9333ea; border-radius: 14px; padding: 16px; background: #faf5ff; display: flex; flex-direction: column; justify-content: space-between; min-height: 112mm; }
+    .dia-tag { font-size: 10px; font-weight: 800; text-transform: uppercase; color: #7e22ce; letter-spacing: 0.1em; }
+    .titulo-card { font-size: 18px; font-weight: 800; color: #3b0764; margin: 4px 0 8px 0; }
+    .texto-oracao { font-size: 12px; line-height: 1.6; color: #4c1d95; font-style: italic; }
+    .versiculo-card { font-size: 10px; font-weight: bold; color: #6b21a8; margin-top: 8px; border-top: 1px solid #e9d5ff; padding-top: 6px; }
+    @media print {
+      body { background: white; }
+      .no-print, .audio-card { display: none !important; }
+      .page-a4 { border: none; margin: 0; padding: 0; page-break-after: always; height: 270mm; }
+    }
+  </style>
+</head>
+<body>
+  <div class="no-print">
+    <span>🎧 <strong>Bônus #2 Completo:</strong> Ouça o Áudio MP3 abaixo e imprima os 7 Cartões de Cabeceira (Segunda a Domingo).</span>
+    <button onclick="window.print()">Imprimir os 7 Cartões (PDF)</button>
+  </div>
+
+  <!-- PLAYER DE ÁUDIO REAL (NÃO IMPRIME) -->
+  <div class="audio-card">
+    <span style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: #facc15; font-weight: 800;">🎧 Áudio Guiado Oficial • Com Fundo Musical Sereno</span>
+    <h2>Oração Infantil Guiada Para Antes de Dormir</h2>
+    <p>Coloque este áudio para tocar baixinho ao lado da caminha na hora de dormir para acalmar o coração da criança e afastar o medo do escuro.</p>
+    <audio controls preload="metadata">
+      <source src="assets/audio/oracao-infantil-dormir.mp3" type="audio/mpeg">
+      Seu navegador não suporta áudio HTML5.
+    </audio>
+    <a href="assets/audio/oracao-infantil-dormir.mp3" download="oracao-infantil-colorindo-a-fe.mp3" class="btn-download">⬇️ Baixar Áudio MP3 no Celular</a>
+  </div>
+
+  <div class="container">
+    <!-- FOLHA 1: SEGUNDA A QUINTA -->
+    <section class="page-a4">
+      <div style="text-align: center; margin-bottom: 12px;">
+        <span style="font-size: 11px; font-weight: bold; text-transform: uppercase; color: #7e22ce;">Folha 1 de 2 • Recorte na Linha Pontilhada</span>
+        <h2 style="font-size: 20px; font-weight: 800; color: #3b0764;">Cartões de Oração (Segunda a Quinta)</h2>
+      </div>
+      <div class="grid-cartoes">
+        <div class="cartao"><div><span class="dia-tag">Segunda-Feira • Gratidão</span><h3 class="titulo-card">Obrigado pelo Meu Dia ☀️</h3><p class="texto-oracao">“Querido Jesus, obrigado pela minha caminha fofa, pelo meu papai e pela minha mamãe. Guarda a minha noite com Teus anjos queridos. Amém!”</p></div><div class="versiculo-card">“Em paz me deito e logo pego no sono, pois só Tu, Senhor, me fazes viver seguro.” (Sl 4:8)</div></div>
+        <div class="cartao"><div><span class="dia-tag">Terça-Feira • Coragem</span><h3 class="titulo-card">Não Tenho Medo do Escuro 🦁</h3><p class="texto-oracao">“Papai do Céu, assim como o Senhor cuidou de Daniel na cova dos leões, cuida de mim agora. O escuro não me assusta porque a Tua luz brilha aqui no meu quarto. Amém!”</p></div><div class="versiculo-card">“O Senhor é a minha luz e a minha salvação; de quem terei medo?” (Sl 27:1)</div></div>
+        <div class="cartao"><div><span class="dia-tag">Quarta-Feira • Bondade</span><h3 class="titulo-card">Um Coração que Ama e Divide 🍞</h3><p class="texto-oracao">“Senhor Jesus, me ensina a ser obediente, a emprestar meus brinquedos e a tratar meus amiguinhos com respeito e carinho. Amém!”</p></div><div class="versiculo-card">“Sejam bondosos e compassivos uns para com os outros.” (Ef 4:32)</div></div>
+        <div class="cartao"><div><span class="dia-tag">Quinta-Feira • Paz</span><h3 class="titulo-card">Acalma o Meu Coraçãozinho ⛵</h3><p class="texto-oracao">“Querido Deus, quando eu ficar triste ou agitado, sopra a Tua paz no meu peito igual Jesus soprou sobre o mar tempestuoso. Amém!”</p></div><div class="versiculo-card">“Deixo com vocês a paz; a minha paz lhes dou.” (Jo 14:27)</div></div>
+      </div>
+    </section>
+
+    <!-- FOLHA 2: SEXTA A DOMINGO -->
+    <section class="page-a4">
+      <div style="text-align: center; margin-bottom: 12px;">
+        <span style="font-size: 11px; font-weight: bold; text-transform: uppercase; color: #7e22ce;">Folha 2 de 2 • Recorte na Linha Pontilhada</span>
+        <h2 style="font-size: 20px; font-weight: 800; color: #3b0764;">Cartões de Oração (Sexta a Domingo)</h2>
+      </div>
+      <div class="grid-cartoes">
+        <div class="cartao"><div><span class="dia-tag">Sexta-Feira • Perdão</span><h3 class="titulo-card">Coração Limpo e Alegre 💧</h3><p class="texto-oracao">“Jesus querido, se hoje eu respondi feio ou desobedeci, me perdoa. Lava o meu coração e me ajuda a ser cada dia mais parecido contigo. Amém!”</p></div><div class="versiculo-card">“Cria em mim, ó Deus, um coração puro.” (Sl 51:10)</div></div>
+        <div class="cartao"><div><span class="dia-tag">Sábado • Proteção da Família</span><h3 class="titulo-card">Cuidando da Minha Casa 🏠</h3><p class="texto-oracao">“Papai do Céu, abençoa a minha casa, os meus avós, os meus amiguinhos e prepara o meu coração para amanhã ir te adorar na igreja! Amém!”</p></div><div class="versiculo-card">“O anjo do Senhor acampa-se ao redor dos que o temem.” (Sl 34:7)</div></div>
+        <div class="cartao" style="grid-column: span 2; min-height: 90mm;"><div><span class="dia-tag">Domingo • Dia do Senhor</span><h3 class="titulo-card">Alegria na Casa de Deus 🕊️</h3><p class="texto-oracao">“Obrigado, Senhor, pelo culto lindo de hoje! Obrigado pelas histórias da Bíblia que eu aprendi e colori. Que a Tua Palavra fique guardada no meu coração durante toda a semana que vai começar. Amém!”</p></div><div class="versiculo-card">“Alegrei-me quando me disseram: Vamos à casa do Senhor!” (Sl 122:1)</div></div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
