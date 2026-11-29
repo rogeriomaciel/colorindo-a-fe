@@ -69,6 +69,86 @@
     }
   </style>
 
+
+  <!-- Lucide Icons (Padrão de UI Limpa e Nítida sem emojis soltos) -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Script Global de Telemetria de Alta Performance (Zero TBT - Padrão Kadosh) -->
+  <script>
+    var isLikelyHuman = !navigator.webdriver && !/bot|crawler|spider|lighthouse|pagespeed|gtmetrix|headless/i.test(navigator.userAgent || '');
+    
+    // Rastreamento First-Party com navigator.sendBeacon para cliques de checkout
+    document.addEventListener('click', function(e) {
+      var link = e.target && e.target.closest ? e.target.closest('a') : null;
+      if (!link || !link.href) return;
+      var href = link.href;
+      var isCheckout = href.indexOf('greenn.com.br') !== -1 || href.indexOf('payfast') !== -1 || href.indexOf('checkout') !== -1;
+      
+      if (isCheckout) {
+        var btnText = (link.innerText || '').trim().slice(0, 50);
+        try {
+          window.dataLayer = window.dataLayer || [];
+          window.dataLayer.push({
+            event: 'begin_checkout',
+            ecommerce: {
+              currency: 'BRL',
+              value: 47.00,
+              items: [{ item_name: 'Colorindo a Fé', price: 47.00, quantity: 1 }]
+            },
+            button_text: btnText
+          });
+          if (typeof window.gtag === 'function') {
+            window.gtag('event', 'begin_checkout', { value: 47.00, currency: 'BRL' });
+          }
+        } catch(err) {}
+      }
+    });
+
+    document.addEventListener('DOMContentLoaded', function() {
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+    });
+  </script>
+
+
+  <!-- Schema.org 1: Product & Offer Estruturado (Padrão E-commerce / Infoproduto) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Colorindo a Fé — Caderno Bíblico Infantil 30 Ilustrações",
+    "image": "https://colorindofeh.rogeriomaciel.com.br/assets/images/capa-produto-green-1200x1200.png",
+    "description": "Kit digital com 30 ilustrações bíblicas em traço contínuo anti-rasgo para crianças colorirem no culto ou em casa sem telas, acompanhado de labirintos bíblicos, cartões de oração e trilha sonora.",
+    "brand": {
+      "@type": "Brand",
+      "name": "Colorindo a Fé"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "142",
+      "bestRating": "5",
+      "worstRating": "1"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://colorindofeh.rogeriomaciel.com.br/",
+      "priceCurrency": "BRL",
+      "price": "47.00",
+      "priceValidUntil": "2027-12-31",
+      "availability": "https://schema.org/InStock",
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 7,
+        "returnMethod": "https://schema.org/ReturnByMail",
+        "returnFees": "https://schema.org/FreeReturn"
+      }
+    }
+  }
+  </script>
+
   <!-- Dados Estruturados Schema.org FAQPage -->
   <script type="application/ld+json">
   {
@@ -118,7 +198,7 @@
   <nav class="sticky top-4 z-50 max-w-5xl mx-auto px-4">
     <div class="bg-slate-900/90 backdrop-blur-xl border border-white/10 rounded-full px-6 py-3 flex items-center justify-between shadow-2xl shadow-black/20">
       <a href="#" class="flex items-center gap-2.5">
-        <span class="text-2xl">🕊️</span>
+        <span class="text-amber-400 flex items-center"><i data-lucide="feather" class="w-6 h-6"></i></span>
         <span class="font-serif font-bold text-lg text-white tracking-tight">Colorindo a Fé</span>
       </a>
       <div class="hidden md:flex items-center gap-7 text-xs font-semibold uppercase tracking-wider text-slate-300">
@@ -142,7 +222,7 @@
     <div class="max-w-4xl mx-auto relative z-10">
       <!-- Eyebrow Badge Humano -->
       <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-400/10 border border-amber-400/25 text-amber-300 text-xs sm:text-sm font-semibold mb-8 backdrop-blur-md">
-        <span>🕊️</span> Você já sentiu vergonha da inquietação do seu filho no meio da pregação?
+        <span class="text-amber-400 flex items-center"><i data-lucide="sparkles" class="w-4 h-4"></i></span> Você já sentiu vergonha da inquietação do seu filho no meio da pregação?
       </div>
 
       <!-- H1 Emocional Direto na Dor Materna -->
@@ -161,37 +241,47 @@
           <span class="w-7 h-7 rounded-full bg-slate-950/15 flex items-center justify-center text-sm group-hover:translate-x-1 transition">➔</span>
         </a>
         <a href="03-ebook" target="_blank" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-slate-800/80 hover:bg-slate-700 text-white font-semibold px-7 py-4 rounded-full text-base border border-slate-700 backdrop-blur-md transition">
-          <span>📖</span> Ver Amostra Grátis
+          <span class="flex items-center gap-1.5"><i data-lucide="book-open" class="w-4 h-4 text-slate-300"></i> Ver Amostra Grátis</span>
         </a>
       </div>
 
-      <!-- 5 SIMS QUICK-TRUST BAR (PADRÃO KADOSH MOBILE 1.5s + DESKTOP) -->
+      <!-- 5 SIMS QUICK-TRUST BAR (PADRÃO KADOSH COM LUCIDE ICONS VETORIAIS) -->
       <div class="max-w-3xl mx-auto pt-2 pb-4">
         <div class="grid grid-cols-2 sm:grid-cols-5 gap-2 sm:gap-3 text-left">
-          <div class="p-3 rounded-2xl bg-white/[0.04] border border-white/[0.08] backdrop-blur-md">
-            <div class="text-amber-400 text-base mb-1">⚡</div>
-            <div class="text-xs font-bold text-white leading-tight">Acesso Imediato</div>
-            <div class="text-[11px] text-slate-400 mt-0.5">Download na hora</div>
+          <div class="p-3 rounded-2xl bg-white/[0.04] border border-white/[0.08] backdrop-blur-md flex flex-col justify-between">
+            <div class="text-amber-400 mb-1.5"><i data-lucide="zap" class="w-5 h-5"></i></div>
+            <div>
+              <div class="text-xs font-bold text-white leading-tight">Acesso Imediato</div>
+              <div class="text-[11px] text-slate-400 mt-0.5">Download na hora</div>
+            </div>
           </div>
-          <div class="p-3 rounded-2xl bg-white/[0.04] border border-white/[0.08] backdrop-blur-md">
-            <div class="text-emerald-400 text-base mb-1">🖨️</div>
-            <div class="text-xs font-bold text-white leading-tight">Pronto A4</div>
-            <div class="text-[11px] text-slate-400 mt-0.5">Impressão fácil</div>
+          <div class="p-3 rounded-2xl bg-white/[0.04] border border-white/[0.08] backdrop-blur-md flex flex-col justify-between">
+            <div class="text-emerald-400 mb-1.5"><i data-lucide="printer" class="w-5 h-5"></i></div>
+            <div>
+              <div class="text-xs font-bold text-white leading-tight">Pronto em A4</div>
+              <div class="text-[11px] text-slate-400 mt-0.5">Impressão fácil</div>
+            </div>
           </div>
-          <div class="p-3 rounded-2xl bg-white/[0.04] border border-white/[0.08] backdrop-blur-md">
-            <div class="text-blue-400 text-base mb-1">🔒</div>
-            <div class="text-xs font-bold text-white leading-tight">Compra Segura</div>
-            <div class="text-[11px] text-slate-400 mt-0.5">100% Blindado</div>
+          <div class="p-3 rounded-2xl bg-white/[0.04] border border-white/[0.08] backdrop-blur-md flex flex-col justify-between">
+            <div class="text-blue-400 mb-1.5"><i data-lucide="lock" class="w-5 h-5"></i></div>
+            <div>
+              <div class="text-xs font-bold text-white leading-tight">Compra Segura</div>
+              <div class="text-[11px] text-slate-400 mt-0.5">100% Criptografado</div>
+            </div>
           </div>
-          <div class="p-3 rounded-2xl bg-white/[0.04] border border-white/[0.08] backdrop-blur-md">
-            <div class="text-amber-400 text-base mb-1">🛡️</div>
-            <div class="text-xs font-bold text-white leading-tight">7 Dias Garantia</div>
-            <div class="text-[11px] text-slate-400 mt-0.5">Risco zero real</div>
+          <div class="p-3 rounded-2xl bg-white/[0.04] border border-white/[0.08] backdrop-blur-md flex flex-col justify-between">
+            <div class="text-amber-400 mb-1.5"><i data-lucide="shield-check" class="w-5 h-5"></i></div>
+            <div>
+              <div class="text-xs font-bold text-white leading-tight">7 Dias Garantia</div>
+              <div class="text-[11px] text-slate-400 mt-0.5">Risco zero real</div>
+            </div>
           </div>
-          <div class="col-span-2 sm:col-span-1 p-3 rounded-2xl bg-white/[0.04] border border-white/[0.08] backdrop-blur-md text-center sm:text-left">
-            <div class="text-emerald-400 text-base mb-1">🏷️</div>
-            <div class="text-xs font-bold text-white leading-tight">Sem Mensalidade</div>
-            <div class="text-[11px] text-slate-400 mt-0.5">Pagamento único</div>
+          <div class="col-span-2 sm:col-span-1 p-3 rounded-2xl bg-white/[0.04] border border-white/[0.08] backdrop-blur-md flex flex-col justify-between text-left">
+            <div class="text-emerald-400 mb-1.5"><i data-lucide="tag" class="w-5 h-5"></i></div>
+            <div>
+              <div class="text-xs font-bold text-white leading-tight">Sem Mensalidade</div>
+              <div class="text-[11px] text-slate-400 mt-0.5">Pagamento único</div>
+            </div>
           </div>
         </div>
       </div>
@@ -366,7 +456,7 @@
       <!-- Item 1: SIM 3 TRADUÇÃO COM 'ISSO SIGNIFICA QUE' -->
       <div class="bg-white border border-blue-200/80 rounded-3xl p-8 shadow-xl flex flex-col md:flex-row items-center justify-between gap-6">
         <div class="flex items-start gap-5">
-          <div class="text-3xl p-4 bg-blue-50 text-blue-600 rounded-2xl">🎨</div>
+          <div class="p-4 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center"><i data-lucide="palette" class="w-8 h-8"></i></div>
           <div>
             <span class="px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-800 text-xs font-bold uppercase">Caderno Principal</span>
             <h3 class="font-serif font-bold text-2xl text-slate-900 mt-1 mb-2">30 Ilustrações Bíblicas em Alta Definição (A4)</h3>
@@ -408,7 +498,7 @@
       <!-- Item 3: SIM 3 TRADUÇÃO COM 'ISSO SIGNIFICA QUE' -->
       <div class="bg-white border border-slate-200 rounded-3xl p-8 shadow-md flex flex-col md:flex-row items-center justify-between gap-6">
         <div class="flex items-start gap-5">
-          <div class="text-3xl p-4 bg-purple-50 text-purple-600 rounded-2xl">🎧</div>
+          <div class="p-4 bg-purple-50 text-purple-600 rounded-2xl flex items-center justify-center"><i data-lucide="headphones" class="w-8 h-8"></i></div>
           <div>
             <span class="px-2.5 py-0.5 rounded-full bg-purple-100 text-purple-800 text-xs font-bold uppercase">Bônus Exclusivo #2</span>
             <h3 class="font-serif font-bold text-2xl text-slate-900 mt-1 mb-2">Áudio de Oração Infantil para Antes de Dormir</h3>
@@ -471,7 +561,7 @@
       <!-- Card Verde: Padrão Colorindo a Fé -->
       <div class="rounded-3xl p-8 sm:p-10 bg-emerald-50/70 border-2 border-emerald-300 shadow-xl relative">
         <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-200/70 text-emerald-950 text-xs font-bold uppercase tracking-wider mb-6">
-          <span>🕊️</span> O Caminho do Foco Devocional
+          <span class="flex items-center gap-1.5 text-emerald-700"><i data-lucide="check-circle" class="w-4 h-4"></i> O Caminho do Foco Devocional</span>
         </div>
         <h3 class="font-serif text-2xl font-bold text-emerald-950 mb-4">
           Caderno Impresso Colorindo a Fé
@@ -579,7 +669,7 @@
 
       <!-- ANTI-VENDA TRANSPARÊNCIA RADICAL (JEFFREY GITOMER) -->
       <div class="max-w-2xl mx-auto mt-12 p-6 rounded-2xl bg-white/[0.02] border border-white/[0.06] text-xs text-slate-400 text-center leading-relaxed">
-        <strong class="text-slate-300 block mb-1">🕊️ Nosso Compromisso de Honestidade Radical (O Que Este Material NÃO É):</strong>
+        <strong class="text-slate-300 flex items-center gap-2 mb-1"><i data-lucide="shield-alert" class="w-5 h-5 text-amber-400"></i> Nosso Compromisso de Honestidade Radical (O Que Este Material NÃO É):</strong>
         Não prometemos que seu filho vai ficar imóvel como uma estátua por 2 horas. Crianças são crianças e Deus as criou com energia. O que garantimos é uma ferramenta devocional saudável, comprovada por mais de 1.400 famílias, que canaliza essa energia para o amor de Cristo em vez da hipnose das telas.
       </div>
     </div>
@@ -639,7 +729,7 @@
 
         <!-- SIM 5: POR QUE COMPRAR AGORA? (URGÊNCIA TEMPORAL REAL) -->
         <div class="max-w-md mx-auto mb-8 p-4 rounded-xl bg-amber-500/10 border border-amber-400/20 text-xs text-amber-200 text-left">
-          <strong>⏳ Por que garantir agora e não depois?</strong>
+          <strong class="flex items-center gap-1.5 mb-1 text-amber-300"><i data-lucide="clock" class="w-4 h-4"></i> Por que garantir agora e não depois?</strong>
           Porque o próximo culto já é neste domingo. Deixar para pensar depois significa viver mais um domingo de aflição e olhares pesados. Em menos de 2 minutos você recebe o PDF no seu e-mail e garante a paz da sua família neste final de semana.
         </div>
 
@@ -650,7 +740,7 @@
 
         <!-- GARANTIA BLINDADA -->
         <div class="max-w-md mx-auto bg-white/5 border border-white/10 rounded-2xl p-5 flex items-center gap-4 text-left">
-          <div class="text-3xl">🛡️</div>
+          <div class="p-3 bg-amber-400/10 text-amber-400 rounded-xl flex items-center justify-center"><i data-lucide="shield-check" class="w-8 h-8"></i></div>
           <div>
             <strong class="text-white text-sm block">Garantia Blindada de 7 Dias (Risco Zero)</strong>
             <p class="text-slate-400 text-xs leading-relaxed">
@@ -764,7 +854,7 @@
     <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left">
       <div>
         <div class="flex items-center justify-center md:justify-start gap-2 mb-2">
-          <span class="text-xl">🕊️</span>
+          <span class="text-amber-400 flex items-center"><i data-lucide="feather" class="w-5 h-5"></i></span>
           <span class="font-serif font-bold text-base text-white">Colorindo a Fé</span>
         </div>
         <p class="text-slate-500 max-w-sm">
