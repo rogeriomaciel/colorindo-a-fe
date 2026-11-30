@@ -1,7 +1,6 @@
 # COLORINDO A FÉ
 > Material cristão educativo com 30 ilustrações bíblicas vetorizadas e histórias guiadas para manter crianças atentas e reverentes durante o culto na igreja sem necessidade de telas ou celulares.
 
-- Landing Page Oficial: https://colorindofeh.rogeriomaciel.com.br/
-- Amostra do E-book: https://colorindofeh.rogeriomaciel.com.br/03-ebook
-- Hub de Artigos: https://colorindofeh.rogeriomaciel.com.br/artigos/
-- Artigo Principal: https://colorindofeh.rogeriomaciel.com.br/artigos/como-manter-criancas-atentas-no-culto
+- Landing Page Oficial: https://colorindofeh.viverebem.com.br/
+- Hub de Artigos: https://colorindofeh.viverebem.com.br/artigos/
+- Artigo Principal: https://colorindofeh.viverebem.com.br/artigos/como-manter-criancas-atentas-no-culto

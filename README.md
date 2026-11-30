@@ -1,7 +1,7 @@
 # Colorindo a Fé — Caderno Bíblico Infantil para Colorir
 
-> **Site Oficial:** [https://colorindofeh.rogeriomaciel.com.br](https://colorindofeh.rogeriomaciel.com.br)  
-> **Área de Entrega:** [https://colorindofeh.rogeriomaciel.com.br/area-entrega](https://colorindofeh.rogeriomaciel.com.br/area-entrega)
+> **Site Oficial:** [https://colorindofeh.viverebem.com.br](https://colorindofeh.viverebem.com.br)  
+> **Área de Entrega:** [https://colorindofeh.viverebem.com.br/area-entrega](https://colorindofeh.viverebem.com.br/area-entrega)
 
 Produto digital 100% autônomo gerado e mantido pelo ecossistema **MeuMelhorFuncionario** & **CLE** (Comando de Liderança Estratégica).
 
@@ -24,5 +24,5 @@ Produto digital 100% autônomo gerado e mantido pelo ecossistema **MeuMelhorFunc
 
 ## 🚀 Deploy e Infraestrutura
 
-- **Hospedagem:** Cloudflare Pages (`colorindofeh.pages.dev` / CNAME `colorindofeh.rogeriomaciel.com.br`)
+- **Hospedagem:** Cloudflare Pages (`colorindofeh.pages.dev` / CNAME `colorindofeh.viverebem.com.br`)
 - **Pipeline:** GitHub Actions (`.github/workflows/deploy.yml`) com Cloudflare Pages Direct Upload

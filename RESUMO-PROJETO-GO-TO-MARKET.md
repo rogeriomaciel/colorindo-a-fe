@@ -13,8 +13,8 @@ Colocar o produto **Colorindo a Fé** formalmente **em produção para vender**,
 
 | Elemento | Status | Link / Localização |
 | :--- | :---: | :--- |
-| **Domínio Oficial de Vendas** | 🟢 Live | [`https://colorindofeh.rogeriomaciel.com.br/`](https://colorindofeh.rogeriomaciel.com.br/) |
-| **Área de Entrega dos Clientes** | 🟢 Live | [`https://colorindofeh.rogeriomaciel.com.br/area-entrega`](https://colorindofeh.rogeriomaciel.com.br/area-entrega) |
+| **Domínio Oficial de Vendas** | 🟢 Live | [`https://colorindofeh.viverebem.com.br/`](https://colorindofeh.viverebem.com.br/) |
+| **Área de Entrega dos Clientes** | 🟢 Live | [`https://colorindofeh.viverebem.com.br/area-entrega`](https://colorindofeh.viverebem.com.br/area-entrega) |
 | **Repositório GitHub Exclusivo** | 🟢 Sincronizado | [`github.com/rogeriomaciel/colorindo-a-fe`](https://github.com/rogeriomaciel/colorindo-a-fe) |
 | **Diretório Local Autocontido** | 🟢 Pronto | `/rogerio/core/colorindofeh/` |
 | **Hospedagem & CDN Edge** | 🟢 Ativo | Cloudflare Pages (`colorindofeh.pages.dev`) |
@@ -74,7 +74,7 @@ Colocar o produto **Colorindo a Fé** formalmente **em produção para vender**,
 1. **Cadastrar Produto no Gateway de Pagamento (Kiwify / Green / Hotmart):**
    - Configurar produto principal (R$ 27,00) com entrega do PDF do Caderno + Bônus.
    - Configurar o Order Bump "Mãos que Pintam" (R$ 12,90).
-   - Configurar URL de Obrigado/Redirecionamento para `https://colorindofeh.rogeriomaciel.com.br/area-entrega`.
+   - Configurar URL de Obrigado/Redirecionamento para `https://colorindofeh.viverebem.com.br/area-entrega`.
 2. **Substituir Links Temporários de Checkout na Landing Page (`index.html`):**
    - Inserir a URL real do checkout nos botões de CTA da página.
 3. **Ativar Telemetria e Monitoramento:**
