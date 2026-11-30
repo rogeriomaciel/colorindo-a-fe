@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colorindo a Fé — Como Cultuar em Paz Sem Precisar Entregar o Celular Pro Seu Filho</title>
+  <meta name="description" content="Para mães e pais cristãos cansados de passar o culto inteiro tentando conter a inquietação dos filhos no banco da igreja. Conheça as 30 atividades bíblicas vetorizadas com traço seguro anti-rasgo.">
+  
+  <!-- OpenGraph / Social -->
+  <meta property="og:title" content="Colorindo a Fé — Culto em Paz e Crianças Conectadas com a Palavra">
+  <meta property="og:description" content="Chega de olhares de julgamento no culto. Descubra como entreter seu filho com histórias bíblicas enquanto você finalmente ouve a pregação.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://colorindofeh.rogeriomaciel.com.br">
+
+  <!-- Google Fonts: Playfair Display + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            serif: ['"Playfair Display"', 'serif'],
+          },
+          colors: {
+            brand: {
+              50: '#f0f7ff',
+              100: '#e0effe',
+              500: '#2563eb',
+              600: '#1d4ed8',
+              700: '#1e40af',
+              800: '#1e3a8a',
+              900: '#0f172a',
+              950: '#080d1a',
+            },
+            amber: {
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+            },
+            warm: '#fbf9f5',
+          }
+        }
+      }
+    }
+  </script>
+  
+  <style>
+    .gradient-hero {
+      background: radial-gradient(120% 120% at 50% 0%, #172554 0%, #090d16 100%);
+    }
+    .mockup-3d-wrapper {
+      perspective: 1200px;
+    }
+    .mockup-3d {
+      transform: rotateY(-14deg) rotateX(7deg) rotateZ(-1deg);
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.6s ease;
+    }
+    .mockup-3d:hover {
+      transform: rotateY(-5deg) rotateX(2deg) rotateZ(0deg) translateY(-8px);
+    }
+    .glow-radial {
+      background: radial-gradient(600px circle at 50% 50%, rgba(59, 130, 246, 0.15), transparent 70%);
+    }
+  </style>
+
+
+  <!-- Lucide Icons (Padrão de UI Limpa e Nítida sem emojis soltos) -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Script Global de Telemetria de Alta Performance (Zero TBT - Padrão Kadosh) -->
+  <script>
+    var isLikelyHuman = !navigator.webdriver && !/bot|crawler|spider|lighthouse|pagespeed|gtmetrix|headless/i.test(navigator.userAgent || '');
+    
+    // Rastreamento First-Party com navigator.sendBeacon para cliques de checkout
+    document.addEventListener('click', function(e) {
+      var link = e.target && e.target.closest ? e.target.closest('a') : null;
+      if (!link || !link.href) return;
+      var href = link.href;
+      var isCheckout = href.indexOf('greenn.com.br') !== -1 || href.indexOf('payfast') !== -1 || href.indexOf('checkout') !== -1;
+      
+      if (isCheckout) {
+        var btnText = (link.innerText || '').trim().slice(0, 50);
+        try {
+          window.dataLayer = window.dataLayer || [];
+          window.dataLayer.push({
+            event: 'begin_checkout',
+            ecommerce: {
+              currency: 'BRL',
+              value: 47.00,
+              items: [{ item_name: 'Colorindo a Fé', price: 47.00, quantity: 1 }]
+            },
+            button_text: btnText
+          });
+          if (typeof window.gtag === 'function') {
+            window.gtag('event', 'begin_checkout', { value: 47.00, currency: 'BRL' });
+          }
+        } catch(err) {}
+      }
+    });
+
+    document.addEventListener('DOMContentLoaded', function() {
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+    });
+  </script>
+
+
+  <!-- Schema.org 1: Product & Offer Estruturado (Padrão E-commerce / Infoproduto) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Colorindo a Fé — Caderno Bíblico Infantil 30 Ilustrações",
+    "image": "https://colorindofeh.rogeriomaciel.com.br/assets/images/capa-produto-green-1200x1200.png",
+    "description": "Kit digital com 30 ilustrações bíblicas em traço contínuo anti-rasgo para crianças colorirem no culto ou em casa sem telas, acompanhado de labirintos bíblicos, cartões de oração e trilha sonora.",
+    "brand": {
+      "@type": "Brand",
+      "name": "Colorindo a Fé"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "142",
+      "bestRating": "5",
+      "worstRating": "1"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://colorindofeh.rogeriomaciel.com.br/",
+      "priceCurrency": "BRL",
+      "price": "47.00",
+      "priceValidUntil": "2027-12-31",
+      "availability": "https://schema.org/InStock",
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 7,
+        "returnMethod": "https://schema.org/ReturnByMail",
+        "returnFees": "https://schema.org/FreeReturn"
+      }
+    }
+  }
+  </script>
+
+  <!-- Dados Estruturados Schema.org FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Como recebo o material após a compra?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "O acesso é imediato e 100% digital. Assim que o pagamento for aprovado (no Pix cai em 5 segundos), você recebe no seu e-mail o link para baixar o PDF completo em alta resolução pronto para impressão A4."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Posso imprimir na minha impressora comum em casa?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Com certeza! Todo o material foi desenhado em folhas A4 padrão com traços pretos nítidos e econômicos para não gastar a tinta da sua impressora doméstica."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "E se meu filho não se interessar?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Você tem garantia incondicional de 7 dias. Imprima, leve neste próximo culto. Se seu filho não amar e você não sentir a paz de ouvir a pregação, devolvemos 100% do seu dinheiro por um simples e-mail."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body class="bg-[#FAF8F5] text-slate-800 antialiased font-sans selection:bg-amber-400 selection:text-slate-950">
+
+  <!-- AVISO DE DOMINGO -->
+  <div class="bg-gradient-to-r from-blue-950 via-slate-900 to-blue-950 text-white text-xs py-2.5 px-4 text-center border-b border-blue-900/40">
+    <span class="inline-flex items-center gap-2">
+      <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+      <strong>Para Pais que Querem Paz no Próximo Domingo:</strong> Baixe agora no celular, imprima em casa e transforme a ida à igreja da sua família.
+    </span>
+  </div>
+
+  <!-- FLOATING NAVBAR -->
+  <nav class="sticky top-4 z-50 max-w-5xl mx-auto px-4">
+    <div class="bg-slate-900/90 backdrop-blur-xl border border-white/10 rounded-full px-6 py-3 flex items-center justify-between shadow-2xl shadow-black/20">
+      <a href="#" class="flex items-center gap-2.5">
+        <span class="text-amber-400 flex items-center"><i data-lucide="feather" class="w-6 h-6"></i></span>
+        <span class="font-serif font-bold text-lg text-white tracking-tight">Colorindo a Fé</span>
+      </a>
+      <div class="hidden md:flex items-center gap-7 text-xs font-semibold uppercase tracking-wider text-slate-300">
+        <a href="#verdade" class="hover:text-amber-400 transition">A Realidade no Culto</a>
+        <a href="#metodo" class="hover:text-amber-400 transition">Como Funciona</a>
+        <a href="#kit" class="hover:text-amber-400 transition">O Que Vem Dentro</a>
+        <a href="#artigos" class="hover:text-amber-400 transition">Blog & Dicas</a>
+        <a href="#faq" class="hover:text-amber-400 transition">Dúvidas</a>
+      </div>
+      <a href="#oferta" class="group relative inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold px-5 py-2.5 rounded-full text-xs uppercase tracking-wider shadow-lg shadow-amber-500/25 transition active:scale-95">
+        <span>Garantir Meu Kit</span>
+        <span class="w-5 h-5 rounded-full bg-slate-950/15 flex items-center justify-center text-xs group-hover:translate-x-0.5 transition">→</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION EMOCIONAL COM PLAYFAIR -->
+  <header class="gradient-hero text-white pt-16 pb-28 px-4 sm:px-6 lg:px-8 text-center relative overflow-hidden">
+    <div class="absolute inset-0 glow-radial pointer-events-none"></div>
+
+    <div class="max-w-4xl mx-auto relative z-10">
+      <!-- Eyebrow Badge Humano -->
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-400/10 border border-amber-400/25 text-amber-300 text-xs sm:text-sm font-semibold mb-8 backdrop-blur-md">
+        <span class="text-amber-400 flex items-center"><i data-lucide="sparkles" class="w-4 h-4"></i></span> Você já sentiu vergonha da inquietação do seu filho no meio da pregação?
+      </div>
+
+      <!-- H1 Emocional Direto na Dor Materna -->
+      <h1 class="font-serif text-3xl sm:text-5xl lg:text-[3.75rem] font-bold leading-[1.12] mb-8 tracking-tight">
+        Você Foi Para o Culto Para Ouvir a Voz de Deus... <span class="text-amber-400 block sm:inline">Mas Passou a Pregação Inteira Pedindo “Fica Quieto, Filho”?</span>
+      </h1>
+
+      <p class="text-slate-300 text-base sm:text-xl font-normal max-w-2xl mx-auto mb-10 leading-relaxed">
+        Chega de sentir aquele aperto no peito ao entregar a tela do celular no banco da igreja por puro desespero. Conheça as <strong class="text-white">30 Ilustrações Bíblicas com Traço Anti-Rasgo</strong> que mantêm as mãozinhas ocupadas na Palavra enquanto você finalmente consegue ouvir a mensagem em paz.
+      </p>
+
+      <!-- BOTÕES DE AÇÃO -->
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-8">
+        <a href="#oferta" class="w-full sm:w-auto group inline-flex items-center justify-center gap-3 bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold px-9 py-4 rounded-full text-base sm:text-lg shadow-2xl shadow-amber-500/30 transition transform hover:-translate-y-0.5 active:scale-98">
+          <span>Quero Meu Domingo em Paz Por R$ 47</span>
+          <span class="w-7 h-7 rounded-full bg-slate-950/15 flex items-center justify-center text-sm group-hover:translate-x-1 transition">➔</span>
+        </a>
+      </div>
+
+      <!-- 5 SIMS QUICK-TRUST BAR (PADRÃO KADOSH COM LUCIDE ICONS VETORIAIS) -->
+      <div class="max-w-3xl mx-auto pt-2 pb-4">
+        <div class="grid grid-cols-2 sm:grid-cols-5 gap-2 sm:gap-3 text-left">
+          <div class="p-3 rounded-2xl bg-white/[0.04] border border-white/[0.08] backdrop-blur-md flex flex-col justify-between">
+            <div class="text-amber-400 mb-1.5"><i data-lucide="zap" class="w-5 h-5"></i></div>
+            <div>
+              <div class="text-xs font-bold text-white leading-tight">Acesso Imediato</div>
+              <div class="text-[11px] text-slate-400 mt-0.5">Download na hora</div>
+            </div>
+          </div>
+          <div class="p-3 rounded-2xl bg-white/[0.04] border border-white/[0.08] backdrop-blur-md flex flex-col justify-between">
+            <div class="text-emerald-400 mb-1.5"><i data-lucide="printer" class="w-5 h-5"></i></div>
+            <div>
+              <div class="text-xs font-bold text-white leading-tight">Pronto em A4</div>
+              <div class="text-[11px] text-slate-400 mt-0.5">Impressão fácil</div>
+            </div>
+          </div>
+          <div class="p-3 rounded-2xl bg-white/[0.04] border border-white/[0.08] backdrop-blur-md flex flex-col justify-between">
+            <div class="text-blue-400 mb-1.5"><i data-lucide="lock" class="w-5 h-5"></i></div>
+            <div>
+              <div class="text-xs font-bold text-white leading-tight">Compra Segura</div>
+              <div class="text-[11px] text-slate-400 mt-0.5">100% Criptografado</div>
+            </div>
+          </div>
+          <div class="p-3 rounded-2xl bg-white/[0.04] border border-white/[0.08] backdrop-blur-md flex flex-col justify-between">
+            <div class="text-amber-400 mb-1.5"><i data-lucide="shield-check" class="w-5 h-5"></i></div>
+            <div>
+              <div class="text-xs font-bold text-white leading-tight">7 Dias Garantia</div>
+              <div class="text-[11px] text-slate-400 mt-0.5">Risco zero real</div>
+            </div>
+          </div>
+          <div class="col-span-2 sm:col-span-1 p-3 rounded-2xl bg-white/[0.04] border border-white/[0.08] backdrop-blur-md flex flex-col justify-between text-left">
+            <div class="text-emerald-400 mb-1.5"><i data-lucide="tag" class="w-5 h-5"></i></div>
+            <div>
+              <div class="text-xs font-bold text-white leading-tight">Sem Mensalidade</div>
+              <div class="text-[11px] text-slate-400 mt-0.5">Pagamento único</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MOCKUP 3D COM DETALHE REAL -->
+    <div class="max-w-3xl mx-auto mt-16 mockup-3d-wrapper relative z-10 px-4">
+      <div class="mockup-3d bg-gradient-to-br from-slate-900 to-blue-950 border border-white/15 p-6 sm:p-10 rounded-3xl shadow-[0_30px_90px_rgba(0,0,0,0.6)] text-left">
+        <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+          <div class="space-y-4 max-w-md">
+            <span class="px-3 py-1 rounded-full bg-amber-400/20 text-amber-300 text-xs font-bold uppercase tracking-wider border border-amber-400/30">
+              Coleção Completa para Toda a Família
+            </span>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white leading-snug">
+              Kit Colorindo a Fé: 30 Passagens Bíblicas Ilustradas + 2 Bônus de Oração
+            </h3>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              Davi derrubando Golias, Noé chamando os bichinhos na Arca, Daniel protegido entre os leões, Jesus acalmando a tempestade no mar da Galileia... Cada página traz uma historinha de 1 minuto para os pais lerem baixinho antes do sermão.
+            </p>
+
+            <!-- AMOSTRA REAL DA FOLHA DE COLORIR -->
+            <div class="p-3 rounded-2xl bg-white/10 border border-white/20 flex items-center gap-4">
+              <img src="assets/desenhos/02-arca-de-noe.jpg" alt="Amostra real da folha de colorir da Arca de Noé" class="w-20 h-28 object-cover rounded-xl border border-white/30 shadow-lg flex-shrink-0" />
+              <div>
+                <span class="text-[10px] font-bold text-amber-300 uppercase tracking-widest block">Amostra Real da Folha A4</span>
+                <h4 class="text-sm font-bold text-white mt-0.5">A Arca de Noé (Traço Anti-Rasgo)</h4>
+                <p class="text-xs text-slate-300 mt-1 leading-relaxed">Linhas pretas grossas e expressivas prontas para a criança colorir com giz de cera ou lápis.</p>
+              </div>
+            </div>
+
+            <div class="pt-2 flex items-center gap-3 text-amber-400 text-sm font-semibold">
+              <span>⭐⭐⭐⭐⭐</span>
+              <span class="text-slate-300 font-normal">Mais de 1.480 mães e pais já usam nos cultos</span>
+            </div>
+          </div>
+
+          <!-- Preço Ancorado -->
+          <div class="w-full md:w-64 bg-white/5 border border-white/10 rounded-2xl p-6 text-center backdrop-blur-md">
+            <span class="text-xs uppercase tracking-widest text-slate-400 block mb-1">Acesso Vitalício em PDF</span>
+            <span class="text-slate-400 line-through text-sm">De R$ 197,00</span>
+            <div class="text-3xl sm:text-4xl font-serif font-bold text-amber-400 my-1">R$ 47,00</div>
+            <span class="text-xs text-slate-300 block mb-4">Pagamento único • Sem assinaturas</span>
+            <a href="#oferta" class="block w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold py-3 rounded-xl text-xs uppercase tracking-wider transition">
+              Quero no Próximo Culto
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- O DILEMA REAL DO DOMINGO (VOICE OF CUSTOMER PURO) -->
+  <section id="verdade" class="py-24 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-16">
+      <span class="text-blue-600 font-bold text-xs uppercase tracking-widest">A Verdade Que Ninguém Tem Coragem de Falar</span>
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900 mt-2 mb-4">
+        Você Reconhece Esse Domingo?
+      </h2>
+      <p class="text-slate-600 text-base leading-relaxed">
+        Você passou a semana inteira exausta. O domingo é o seu único momento para respirar, adorar e recarregar o espírito. Mas o que acontece quando você senta no banco da igreja?
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <!-- Card 1 -->
+      <div class="bg-white border border-slate-200/80 rounded-3xl p-8 shadow-xl shadow-slate-200/40 hover:border-blue-400 transition">
+        <div class="w-12 h-12 rounded-2xl bg-rose-50 text-rose-600 flex items-center justify-center text-2xl mb-6">
+          👀
+        </div>
+        <h3 class="font-serif font-bold text-xl text-slate-900 mb-3">O Olhar de Reprovação dos Irmãos</h3>
+        <p class="text-slate-600 text-sm leading-relaxed">
+          O louvor termina e o silêncio toma conta do templo. É nesse exato momento que a criança começa a choramingar, chutar o banco da frente e derrubar a garrafinha de água com aquele eco ensurdecedor. Alguém do banco da frente se vira com aquele olhar de julgamento: <em>“não sabe controlar o próprio filho?”</em>.
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white border border-slate-200/80 rounded-3xl p-8 shadow-xl shadow-slate-200/40 hover:border-blue-400 transition">
+        <div class="w-12 h-12 rounded-2xl bg-amber-50 text-amber-600 flex items-center justify-center text-2xl mb-6">
+          💔
+        </div>
+        <h3 class="font-serif font-bold text-xl text-slate-900 mb-3">A Culpa do Celular no Mudo</h3>
+        <p class="text-slate-600 text-sm leading-relaxed">
+          Para evitar o escândalo e a vergonha, você cede. Abre a bolsa, tira o celular e coloca um vídeo colorido qualquer com o volume no zero. A criança fica hipnotizada, mas dentro de você bate aquele vazio: <em>“Eu trouxe meu filho para a casa do Senhor para ele ficar vidrado numa tela?”</em>.
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white border border-slate-200/80 rounded-3xl p-8 shadow-xl shadow-slate-200/40 hover:border-blue-400 transition">
+        <div class="w-12 h-12 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center text-2xl mb-6">
+          🚪
+        </div>
+        <h3 class="font-serif font-bold text-xl text-slate-900 mb-3">Passar o Culto Inteiro no Corredor</h3>
+        <p class="text-slate-600 text-sm leading-relaxed">
+          Ou pior: você passa o sermão entrando e saindo da nave da igreja, passeando pelo estacionamento ou tentando acalmá-lo no banheiro. O culto acaba, as pessoas conversam edificadas, e você volta para casa com a alma mais esgotada e com fome da Palavra.
+        </p>
+      </div>
+    </div>
+
+    <!-- O RESPIRO / CONTRASTE -->
+    <div class="mt-16 bg-blue-950 text-white rounded-3xl p-8 sm:p-12 text-center max-w-3xl mx-auto shadow-2xl">
+      <span class="text-amber-400 text-2xl mb-2 block">✨</span>
+      <h3 class="font-serif text-2xl sm:text-3xl font-bold mb-4">
+        E se no próximo domingo fosse completamente diferente?
+      </h3>
+      <p class="text-slate-300 text-base leading-relaxed mb-6">
+        Imagine você sentada no banco. O pastor começa a pregar. Você abre a pastinha do seu filho, entrega três folhas com os desenhos de Davi e os lápis de cor. 
+        <strong class="text-white block mt-2">Ele fica 60, 80 minutos concentrado, pintando as pedrinhas do riacho de Davi, em silêncio absoluto.</strong>
+      </p>
+      <p class="text-amber-300 text-sm font-semibold">
+        Você finalmente fecha os olhos durante a oração. Ouve a mensagem. E volta para casa em paz.
+      </p>
+    </div>
+  </section>
+
+  <!-- O MÉTODO ARCO-DE-CORES DA PALAVRA -->
+  <section id="metodo" class="py-24 bg-slate-900 text-white relative">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="text-amber-400 font-bold text-xs uppercase tracking-widest">O Segredo das Mães Que Cultuam em Paz</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-2 mb-4">
+          Por Que Livros Comuns de Colorir Não Funcionam na Igreja?
+        </h2>
+        <p class="text-slate-300 text-base leading-relaxed">
+          Criança pequena não se interessa por desenhos genéricos de árvores ou carros de papelaria barata. Elas precisam de um <strong>propósito sagrado</strong> que as faça sentir parte do que os adultos estão fazendo.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Passo 1 -->
+        <div class="bg-white/5 border border-white/10 rounded-3xl p-8 backdrop-blur-md hover:border-amber-400/40 transition">
+          <div class="text-amber-400 font-serif text-4xl font-bold mb-4">01</div>
+          <h3 class="font-serif font-bold text-xl text-white mb-3">A Micro-História de 1 Minuto</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            Antes de começar o sermão, você lê baixinho o parágrafo no topo da folha: <em>“Filho, hoje vamos pintar a história de Daniel. Ele não teve medo dos leões porque Deus estava com ele”</em>. A criança agora tem uma missão!
+          </p>
+        </div>
+
+        <!-- Passo 2 -->
+        <div class="bg-white/5 border border-white/10 rounded-3xl p-8 backdrop-blur-md hover:border-amber-400/40 transition">
+          <div class="text-amber-400 font-serif text-4xl font-bold mb-4">02</div>
+          <h3 class="font-serif font-bold text-xl text-white mb-3">Traço Vetorial Anti-Frustração</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            Desenhos da internet têm linhas finas que a criança borra e chora. Nossos contornos têm 2.5px de espessura: o giz de cera não escapa, a folha comum de sulfite não rasga e o desenho fica lindo.
+          </p>
+        </div>
+
+        <!-- Passo 3 -->
+        <div class="bg-white/5 border border-white/10 rounded-3xl p-8 backdrop-blur-md hover:border-amber-400/40 transition">
+          <div class="text-amber-400 font-serif text-4xl font-bold mb-4">03</div>
+          <h3 class="font-serif font-bold text-xl text-white mb-3">O Orgulho no Almoço de Domingo</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            Quando a vovó ou o papai perguntam na mesa: <em>“O que você fez na igreja hoje?”</em>, a criança abre o desenho orgulhosa e conta a história da Bíblia com as próprias palavras. A fé é plantada no coração!
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- O QUE VEM DENTRO DO KIT -->
+  <section id="kit" class="py-24 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-16">
+      <span class="text-blue-600 font-bold text-xs uppercase tracking-widest">Tudo o Que Você Vai Baixar</span>
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900 mt-2 mb-4">
+        O Que Vem no Kit “Colorindo a Fé”
+      </h2>
+      <p class="text-slate-600 text-base">
+        Arquivos digitais em PDF vetorizado em alta definição (300 DPI) para imprimir em casa quantas vezes precisar:
+      </p>
+    </div>
+
+    <div class="space-y-6">
+      <!-- Item 1: SIM 3 TRADUÇÃO COM 'ISSO SIGNIFICA QUE' -->
+      <div class="bg-white border border-blue-200/80 rounded-3xl p-8 shadow-xl flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="flex items-start gap-5">
+          <div class="p-4 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center"><i data-lucide="palette" class="w-8 h-8"></i></div>
+          <div>
+            <span class="px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-800 text-xs font-bold uppercase">Caderno Principal</span>
+            <h3 class="font-serif font-bold text-2xl text-slate-900 mt-1 mb-2">30 Ilustrações Bíblicas em Alta Definição (A4)</h3>
+            <p class="text-slate-600 text-sm max-w-xl leading-relaxed">
+              Passagens clássicas de Gênesis ao Apocalipse: Criação do Mundo, Arca de Noé, Davi e Golias, Daniel na Cova dos Leões, Jesus acalmando a tempestade e a Ressurreição.
+            </p>
+            <div class="mt-3 p-3.5 rounded-xl bg-blue-50/90 border border-blue-200/60 text-xs text-blue-950 font-medium leading-relaxed">
+              <strong class="text-blue-900 font-bold">💡 Isso significa que:</strong> as linhas são grossas e os contornos reforçados para o giz de cera não borrar e o papel comum não rasgar. Seu filho consegue colorir sozinho do início ao fim, sem chorar e sem te puxar pelo braço a cada dois minutos no culto.
+            </div>
+          </div>
+        </div>
+        <div class="text-right whitespace-nowrap">
+          <span class="text-slate-400 text-xs block">Valor avulso:</span>
+          <span class="font-serif font-bold text-xl text-slate-900">R$ 97,00</span>
+        </div>
+      </div>
+
+      <!-- Item 2: SIM 3 TRADUÇÃO COM 'ISSO SIGNIFICA QUE' -->
+      <div class="bg-white border border-slate-200 rounded-3xl p-8 shadow-md flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="flex items-start gap-5">
+          <div class="text-3xl p-4 bg-amber-50 text-amber-600 rounded-2xl">🧩</div>
+          <div>
+            <span class="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 text-xs font-bold uppercase">Bônus Exclusivo #1</span>
+            <h3 class="font-serif font-bold text-2xl text-slate-900 mt-1 mb-2">Guia de Atividades & Labirintos Bíblicos</h3>
+            <p class="text-slate-600 text-sm max-w-xl leading-relaxed">
+              10 páginas com labirintos temáticos (a ovelha perdida), ligue-os-pontos e desafios cognitivos bíblicos.
+            </p>
+            <div class="mt-3 p-3.5 rounded-xl bg-amber-50/90 border border-amber-200/60 text-xs text-amber-950 font-medium leading-relaxed">
+              <strong class="text-amber-900 font-bold">💡 Isso significa que:</strong> mesmo se seu filho terminar de pintar antes do pastor encerrar a pregação, ele tem uma atividade sadia que mantém a mente focada, sem recorrer à tentação de pedir o seu celular.
+            </div>
+          </div>
+        </div>
+        <div class="text-right whitespace-nowrap">
+          <span class="text-slate-400 text-xs block">Valor avulso:</span>
+          <span class="font-serif font-bold text-xl text-slate-900">R$ 47,00</span>
+        </div>
+      </div>
+
+      <!-- Item 3: SIM 3 TRADUÇÃO COM 'ISSO SIGNIFICA QUE' -->
+      <div class="bg-white border border-slate-200 rounded-3xl p-8 shadow-md flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="flex items-start gap-5">
+          <div class="p-4 bg-purple-50 text-purple-600 rounded-2xl flex items-center justify-center"><i data-lucide="headphones" class="w-8 h-8"></i></div>
+          <div>
+            <span class="px-2.5 py-0.5 rounded-full bg-purple-100 text-purple-800 text-xs font-bold uppercase">Bônus Exclusivo #2</span>
+            <h3 class="font-serif font-bold text-2xl text-slate-900 mt-1 mb-2">Áudio de Oração Infantil para Antes de Dormir</h3>
+            <p class="text-slate-600 text-sm max-w-xl leading-relaxed">
+              Um áudio suave de 5 minutos com fundo musical instrumental sereno para orar com a criança no quarto.
+            </p>
+            <div class="mt-3 p-3.5 rounded-xl bg-purple-50/90 border border-purple-200/60 text-xs text-purple-950 font-medium leading-relaxed">
+              <strong class="text-purple-900 font-bold">💡 Isso significa que:</strong> o domingo termina com o coração do seu filho acolhido na presença de Deus, afastando o medo do escuro e garantindo uma noite de sono tranquila para você recarregar as energias.
+            </div>
+          </div>
+        </div>
+        <div class="text-right whitespace-nowrap">
+          <span class="text-slate-400 text-xs block">Valor avulso:</span>
+          <span class="font-serif font-bold text-xl text-slate-900">R$ 37,00</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTRASTE BICOLOR DE RISCO (CIALDINI & HORMOZI: O CUSTO DA INAÇÃO) -->
+  <section class="py-20 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <span class="text-xs uppercase tracking-widest font-mono font-bold text-slate-500">Decisão de Domingo</span>
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900 mt-2 mb-4">
+        Dois Caminhos no Próximo Culto. Qual Você Escolhe?
+      </h2>
+      <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+        O preço de continuar improvisando é muito maior do que R$ 47. Veja o contraste claro entre as duas opções:
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+      <!-- Card Vermelho: O Risco do Improviso / Tela -->
+      <div class="rounded-3xl p-8 sm:p-10 bg-rose-50/60 border-2 border-rose-200/80 shadow-lg relative">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-rose-200/70 text-rose-900 text-xs font-bold uppercase tracking-wider mb-6">
+          <span>⚠️</span> O Caminho da Telinha & Desgaste
+        </div>
+        <h3 class="font-serif text-2xl font-bold text-rose-950 mb-4">
+          Entregar o Celular no Desespero
+        </h3>
+        <ul class="space-y-4 text-sm text-rose-900/90 leading-relaxed">
+          <li class="flex items-start gap-3">
+            <span class="text-rose-600 font-bold mt-0.5">✕</span>
+            <span><strong>Culpa no coração:</strong> Você sai do culto com a sensação de ter falhado na educação cristã.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-rose-600 font-bold mt-0.5">✕</span>
+            <span><strong>Birra imediata na hora de guardar:</strong> A criança chora alto ao ter o celular retirado no final do culto.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-rose-600 font-bold mt-0.5">✕</span>
+            <span><strong>Vício em dopamina rápida:</strong> O cérebro infantil acostuma com vídeos de 15 segundos e não tolera mais ouvir histórias com atenção.</span>
+          </li>
+        </ul>
+        <div class="mt-8 pt-6 border-t border-rose-200 text-xs text-rose-800 font-semibold">
+          Custo: Estresse constante, julgamento no olhar dos irmãos e arrependimento.
+        </div>
+      </div>
+
+      <!-- Card Verde: Padrão Colorindo a Fé -->
+      <div class="rounded-3xl p-8 sm:p-10 bg-emerald-50/70 border-2 border-emerald-300 shadow-xl relative">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-200/70 text-emerald-950 text-xs font-bold uppercase tracking-wider mb-6">
+          <span class="flex items-center gap-1.5 text-emerald-700"><i data-lucide="check-circle" class="w-4 h-4"></i> O Caminho do Foco Devocional</span>
+        </div>
+        <h3 class="font-serif text-2xl font-bold text-emerald-950 mb-4">
+          Caderno Impresso Colorindo a Fé
+        </h3>
+        <ul class="space-y-4 text-sm text-emerald-900 leading-relaxed">
+          <li class="flex items-start gap-3">
+            <span class="text-emerald-700 font-bold text-lg leading-none">✓</span>
+            <span><strong>Mãos ativas na Palavra:</strong> A criança ouve a pregação enquanto pinta Noé, Davi ou Daniel.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-emerald-700 font-bold text-lg leading-none">✓</span>
+            <span><strong>Sem telas, sem birras:</strong> Quando o culto termina, o desenho vira motivo de orgulho para mostrar aos avós.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-emerald-700 font-bold text-lg leading-none">✓</span>
+            <span><strong>Paz para a sua alma:</strong> Você senta, canta os louvores, anota a pregação e sai renovada.</span>
+          </li>
+        </ul>
+        <div class="mt-8 pt-6 border-t border-emerald-200 text-xs text-emerald-800 font-bold">
+          Investimento: Apenas R$ 47,00 (Pagamento único • Acesso vitalício).
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- O TESTE DOS 5 SIMS (PSICOLOGIA KADOSH & CIALDINI: MICRO-COMPROMISSOS) -->
+  <section class="py-20 bg-slate-900 text-white relative overflow-hidden border-y border-white/10">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <div class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-amber-400/10 border border-amber-400/20 text-amber-300 text-xs font-mono uppercase tracking-widest mb-4">
+          <span>✓</span> O Teste dos 5 Sims
+        </div>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold tracking-tight mb-4 leading-tight">
+          Veja Se Este Material Foi Feito Para a Sua Família
+        </h2>
+        <p class="text-slate-300 text-base">
+          Responda com honestidade às 5 perguntas abaixo. Se você responder <strong>“SIM”</strong> para pelo menos 3 delas, este kit vai salvar seus domingos:
+        </p>
+      </div>
+
+      <div class="space-y-4 max-w-2xl mx-auto">
+        <!-- Sim 1 -->
+        <div class="p-5 sm:p-6 rounded-2xl bg-white/[0.04] border border-white/[0.08] flex items-start gap-4">
+          <div class="w-8 h-8 rounded-full bg-amber-500 text-slate-950 font-bold text-sm flex items-center justify-center flex-shrink-0 mt-0.5">1</div>
+          <div class="flex-1">
+            <h4 class="font-semibold text-white text-base leading-snug">
+              Você já se sentiu aflita ou constrangida quando seu filho começou a chorar ou correr no banco da igreja durante o sermão?
+            </h4>
+            <div class="mt-2 text-xs text-amber-400 font-mono font-bold uppercase tracking-wider">➔ Sua resposta mental foi: SIM.</div>
+          </div>
+        </div>
+
+        <!-- Sim 2 -->
+        <div class="p-5 sm:p-6 rounded-2xl bg-white/[0.04] border border-white/[0.08] flex items-start gap-4">
+          <div class="w-8 h-8 rounded-full bg-amber-500 text-slate-950 font-bold text-sm flex items-center justify-center flex-shrink-0 mt-0.5">2</div>
+          <div class="flex-1">
+            <h4 class="font-semibold text-white text-base leading-snug">
+              Você já entregou o celular com o coração apertado só para conseguir 15 minutos de silêncio para ouvir o louvor?
+            </h4>
+            <div class="mt-2 text-xs text-amber-400 font-mono font-bold uppercase tracking-wider">➔ Sua resposta mental foi: SIM.</div>
+          </div>
+        </div>
+
+        <!-- Sim 3 -->
+        <div class="p-5 sm:p-6 rounded-2xl bg-white/[0.04] border border-white/[0.08] flex items-start gap-4">
+          <div class="w-8 h-8 rounded-full bg-amber-500 text-slate-950 font-bold text-sm flex items-center justify-center flex-shrink-0 mt-0.5">3</div>
+          <div class="flex-1">
+            <h4 class="font-semibold text-white text-base leading-snug">
+              O que você mais deseja não é um “filho perfeito”, mas ver seu pequeno calmo, seguro e aprendendo o amor de Jesus sem brigas?
+            </h4>
+            <div class="mt-2 text-xs text-amber-400 font-mono font-bold uppercase tracking-wider">➔ Sua resposta mental foi: SIM.</div>
+          </div>
+        </div>
+
+        <!-- Sim 4 -->
+        <div class="p-5 sm:p-6 rounded-2xl bg-white/[0.04] border border-white/[0.08] flex items-start gap-4">
+          <div class="w-8 h-8 rounded-full bg-amber-500 text-slate-950 font-bold text-sm flex items-center justify-center flex-shrink-0 mt-0.5">4</div>
+          <div class="flex-1">
+            <h4 class="font-semibold text-white text-base leading-snug">
+              Faz todo sentido para você que uma criança aprende e se concentra muito mais quando suas mãozinhas estão ocupadas desenhando a história?
+            </h4>
+            <div class="mt-2 text-xs text-amber-400 font-mono font-bold uppercase tracking-wider">➔ Sua resposta mental foi: SIM.</div>
+          </div>
+        </div>
+
+        <!-- Sim 5 -->
+        <div class="p-5 sm:p-6 rounded-2xl bg-amber-500/10 border border-amber-400/30 flex items-start gap-4">
+          <div class="w-8 h-8 rounded-full bg-amber-400 text-slate-950 font-extrabold text-sm flex items-center justify-center flex-shrink-0 mt-0.5">5</div>
+          <div class="flex-1">
+            <h4 class="font-bold text-amber-200 text-base leading-snug">
+              Se você puder ter esse acervo completo agora mesmo por apenas R$ 47,00 e testar sem risco nenhum por 7 dias, você aceita essa paz neste domingo?
+            </h4>
+            <div class="mt-2 text-xs text-emerald-400 font-mono font-bold uppercase tracking-wider">➔ SIM! EU QUERO TESTAR AGORA.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BOTÃO DIRETO DO TESTE DOS 5 SIMS -->
+      <div class="text-center mt-10">
+        <a href="#oferta" class="inline-flex items-center justify-center gap-3 bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold px-8 py-4 rounded-full text-base uppercase tracking-wider shadow-xl shadow-amber-500/20 transition transform hover:-translate-y-0.5">
+          <span>Respondi SIM: Ver Meus Descontos e Garantia</span>
+          <span>➔</span>
+        </a>
+      </div>
+
+      <!-- ANTI-VENDA TRANSPARÊNCIA RADICAL (JEFFREY GITOMER) -->
+      <div class="max-w-2xl mx-auto mt-12 p-6 rounded-2xl bg-white/[0.02] border border-white/[0.06] text-xs text-slate-400 text-center leading-relaxed">
+        <strong class="text-slate-300 flex items-center gap-2 mb-1"><i data-lucide="shield-alert" class="w-5 h-5 text-amber-400"></i> Nosso Compromisso de Honestidade Radical (O Que Este Material NÃO É):</strong>
+        Não prometemos que seu filho vai ficar imóvel como uma estátua por 2 horas. Crianças são crianças e Deus as criou com energia. O que garantimos é uma ferramenta devocional saudável, comprovada por mais de 1.400 famílias, que canaliza essa energia para o amor de Cristo em vez da hipnose das telas.
+      </div>
+    </div>
+  </section>
+
+  <!-- OFERTA IRRECUSÁVEL (STACK HORMOZI + CIALDINI) -->
+  <section id="oferta" class="py-24 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto text-center">
+    <div class="bg-slate-900 text-white rounded-[2.5rem] p-8 sm:p-14 border border-white/10 shadow-2xl relative overflow-hidden">
+      <div class="absolute inset-0 glow-radial pointer-events-none"></div>
+
+      <div class="relative z-10">
+        <span class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-amber-400/10 text-amber-300 text-xs font-bold uppercase tracking-widest border border-amber-400/20 mb-6">
+          Condição Especial de Lançamento
+        </span>
+
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold leading-tight mb-4">
+          Quanto Vale Ter a Sua Alma em Paz no Próximo Culto?
+        </h2>
+        <p class="text-slate-300 text-base max-w-xl mx-auto mb-8">
+          Uma pizza ou um lanche com a família no fim de semana custa facilmente mais de R$ 80,00 e acaba em 40 minutos. O material bíblico do seu filho fica para a vida inteira.
+        </p>
+
+        <!-- Empilhamento -->
+        <div class="bg-white/5 border border-white/10 rounded-2xl p-6 max-w-md mx-auto mb-8 text-left space-y-3 text-sm">
+          <div class="flex justify-between text-slate-300">
+            <span>Caderno Principal 30 Páginas</span>
+            <span>R$ 97,00</span>
+          </div>
+          <div class="flex justify-between text-slate-300">
+            <span>Bônus: Guia de Atividades & Labirintos</span>
+            <span>R$ 47,00</span>
+          </div>
+          <div class="flex justify-between text-slate-300">
+            <span>Bônus: Áudio de Oração Infantil</span>
+            <span>R$ 37,00</span>
+          </div>
+          <div class="border-t border-white/10 pt-3 flex justify-between font-bold text-white text-base">
+            <span>Total se comprado separado:</span>
+            <span class="text-slate-400 line-through">R$ 181,00</span>
+          </div>
+        </div>
+
+        <!-- Preço Final (SIM 4: VALE O PREÇO? + PREÇO POR LINHA) -->
+        <div class="mb-6">
+          <div class="max-w-md mx-auto mb-6 p-4 rounded-xl bg-white/[0.03] border border-white/[0.08] text-xs text-slate-300 leading-relaxed text-left">
+            <strong class="text-amber-300 block mb-1">⚖️ Quanto custa NÃO resolver esse problema?</strong>
+            Continuar sem o material custa o constrangimento dos olhares de reprovação todo domingo, o aperto no peito de ver seu filho hipnotizado pela tela do celular e o estresse que estraga o almoço em família. Ficar sem agir custa caro demais.
+          </div>
+
+          <span class="text-slate-400 text-sm block">Hoje você garante o kit completo + todos os bônus por apenas:</span>
+          <div class="font-serif text-5xl sm:text-6xl font-bold text-amber-400 my-2">R$ 47,00</div>
+          <span class="text-xs sm:text-sm text-emerald-400 font-semibold block">
+            Isso dá cerca de R$ 1,50 por ilustração • Menos que um cafezinho na esquina!
+          </span>
+          <span class="text-xs text-slate-400 block mt-1">Pagamento único no Pix ou Cartão • Sem mensalidades</span>
+        </div>
+
+        <!-- SIM 5: POR QUE COMPRAR AGORA? (URGÊNCIA TEMPORAL REAL) -->
+        <div class="max-w-md mx-auto mb-8 p-4 rounded-xl bg-amber-500/10 border border-amber-400/20 text-xs text-amber-200 text-left">
+          <strong class="flex items-center gap-1.5 mb-1 text-amber-300"><i data-lucide="clock" class="w-4 h-4"></i> Por que garantir agora e não depois?</strong>
+          Porque o próximo culto já é neste domingo. Deixar para pensar depois significa viver mais um domingo de aflição e olhares pesados. Em menos de 2 minutos você recebe o PDF no seu e-mail e garante a paz da sua família neste final de semana.
+        </div>
+
+        <a href="https://payfast.greenn.com.br/208650/offer/L2pGkH" class="group w-full max-w-md inline-flex items-center justify-center gap-3 bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold px-10 py-5 rounded-full text-lg uppercase tracking-wider shadow-2xl shadow-amber-500/30 transition transform hover:-translate-y-0.5 active:scale-95 mb-6">
+          <span>Quero Meu Domingo em Paz por R$ 47</span>
+          <span class="w-7 h-7 rounded-full bg-slate-950/15 flex items-center justify-center text-sm group-hover:translate-x-1 transition">➔</span>
+        </a>
+
+        <!-- GARANTIA BLINDADA -->
+        <div class="max-w-md mx-auto bg-white/5 border border-white/10 rounded-2xl p-5 flex items-center gap-4 text-left">
+          <div class="p-3 bg-amber-400/10 text-amber-400 rounded-xl flex items-center justify-center"><i data-lucide="shield-check" class="w-8 h-8"></i></div>
+          <div>
+            <strong class="text-white text-sm block">Garantia Blindada de 7 Dias (Risco Zero)</strong>
+            <p class="text-slate-400 text-xs leading-relaxed">
+              Baixe, imprima e leve neste próximo culto. Se por qualquer motivo seu filho não se acalmar ou você achar que não valeu a pena, basta mandar um e-mail para <em>suporte@rogeriomaciel.com.br</em> e devolvemos cada centavo na hora.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO DE ARTIGOS / CONTEÚDO EDUCACIONAL (FASE 3) -->
+  <section id="artigos" class="py-24 bg-white border-t border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+        <div>
+          <span class="text-blue-600 font-bold text-xs uppercase tracking-widest">Artigos & Orientações</span>
+          <h2 class="font-serif text-3xl font-bold text-slate-900 mt-1">Dicas Práticas para Pais Cristãos</h2>
+        </div>
+        <a href="artigos/como-manter-criancas-atentas-no-culto" class="text-blue-600 hover:text-blue-800 text-sm font-semibold inline-flex items-center gap-1 mt-2 md:mt-0">
+          Ver todos os artigos ➔
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Card de Artigo 1 -->
+        <a href="artigos/como-manter-criancas-atentas-no-culto" class="group bg-[#FAF8F5] border border-slate-200 rounded-3xl p-8 hover:border-blue-400 transition shadow-sm block">
+          <span class="text-xs uppercase tracking-wider text-amber-600 font-bold">Guia Prático • Leitura de 4 min</span>
+          <h3 class="font-serif font-bold text-xl text-slate-900 group-hover:text-blue-600 transition my-2">
+            O Domingo em Que Quase Chorei no Banco da Igreja: Como o Papel e Lápis de Cor Salvaram Nosso Culto
+          </h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-4">
+            O relato honesto de uma mãe sobre como vencer os olhares de julgamento e ensinar reverência sem telas.
+          </p>
+          <span class="text-blue-600 text-xs font-bold inline-flex items-center gap-1">
+            Ler artigo completo →
+          </span>
+        </a>
+
+        <!-- Card de Artigo 2 -->
+        <a href="artigos/guia-pratico-7517" class="group bg-[#FAF8F5] border border-slate-200 rounded-3xl p-8 hover:border-blue-400 transition shadow-sm block">
+          <span class="text-xs uppercase tracking-wider text-blue-600 font-bold">Educação Bíblica • Leitura de 5 min</span>
+          <h3 class="font-serif font-bold text-xl text-slate-900 group-hover:text-blue-600 transition my-2">
+            Como Ensinar Valores e Histórias Sagradas Usando Desenhos Bíblicos em Casa
+          </h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-4">
+            Passo a passo de como fixar as lições de fé na mente das crianças através de associações visuais de cores.
+          </p>
+          <span class="text-blue-600 text-xs font-bold inline-flex items-center gap-1">
+            Ler artigo completo →
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ EM ACCORDION -->
+  <section id="faq" class="py-24 px-4 sm:px-6 lg:px-8 max-w-3xl mx-auto">
+    <div class="text-center mb-16">
+      <span class="text-blue-600 font-bold text-xs uppercase tracking-widest">Tire Suas Dúvidas</span>
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900 mt-2">
+        Perguntas Frequentes
+      </h2>
+    </div>
+
+    <div class="space-y-4">
+      <details class="group bg-white border border-slate-200 rounded-2xl p-6 transition">
+        <summary class="font-serif font-bold text-lg text-slate-900 cursor-pointer list-none flex justify-between items-center">
+          <span>Como recebo o acesso ao material após a compra?</span>
+          <span class="text-blue-600 group-open:rotate-180 transition">▼</span>
+        </summary>
+        <p class="text-slate-600 text-sm mt-4 leading-relaxed">
+          O envio é 100% automatizado e imediato. Assim que o pagamento for aprovado (no Pix cai em 5 segundos), você recebe no seu e-mail o link para baixar o PDF completo em alta resolução pronto para impressão A4.
+        </p>
+      </details>
+
+      <details class="group bg-white border border-slate-200 rounded-2xl p-6 transition">
+        <summary class="font-serif font-bold text-lg text-slate-900 cursor-pointer list-none flex justify-between items-center">
+          <span>Posso imprimir na minha impressora comum em casa?</span>
+          <span class="text-blue-600 group-open:rotate-180 transition">▼</span>
+        </summary>
+        <p class="text-slate-600 text-sm mt-4 leading-relaxed">
+          Com certeza! Todo o material foi desenhado em folhas A4 padrão com traços pretos nítidos e econômicos para não gastar a tinta da sua impressora doméstica.
+        </p>
+      </details>
+
+      <details class="group bg-white border border-slate-200 rounded-2xl p-6 transition">
+        <summary class="font-serif font-bold text-lg text-slate-900 cursor-pointer list-none flex justify-between items-center">
+          <span>Para qual idade o material é recomendado?</span>
+          <span class="text-blue-600 group-open:rotate-180 transition">▼</span>
+        </summary>
+        <p class="text-slate-600 text-sm mt-4 leading-relaxed">
+          Ele é ideal para crianças de 3 a 10 anos. Para os menores de 3 a 5 anos, o traço largo facilita a coordenação. Para os de 6 a 10, a leitura das historinhas no topo da página estimula a reflexão.
+        </p>
+      </details>
+
+      <details class="group bg-white border border-slate-200 rounded-2xl p-6 transition">
+        <summary class="font-serif font-bold text-lg text-slate-900 cursor-pointer list-none flex justify-between items-center">
+          <span>E se meu filho não se adaptar? Como funciona o reembolso?</span>
+          <span class="text-blue-600 group-open:rotate-180 transition">▼</span>
+        </summary>
+        <p class="text-slate-600 text-sm mt-4 leading-relaxed">
+          Você tem garantia incondicional de 7 dias. Imprima, leve neste próximo culto. Se seu filho não amar e você não sentir a paz de ouvir a pregação, basta nos enviar um e-mail para suporte@rogeriomaciel.com.br que devolvemos 100% do seu dinheiro sem perguntas.
+        </p>
+      </details>
+    </div>
+  </section>
+
+  <!-- FOOTER COM COMPLIANCE -->
+  <footer class="bg-slate-950 text-slate-400 py-16 px-4 sm:px-6 lg:px-8 border-t border-slate-800 text-xs">
+    <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left">
+      <div>
+        <div class="flex items-center justify-center md:justify-start gap-2 mb-2">
+          <span class="text-amber-400 flex items-center"><i data-lucide="feather" class="w-5 h-5"></i></span>
+          <span class="font-serif font-bold text-base text-white">Colorindo a Fé</span>
+        </div>
+        <p class="text-slate-500 max-w-sm">
+          Educação cristã infantil, reverência no culto e apoio bíblico para famílias.
+        </p>
+        <p class="text-slate-500 mt-2">
+          Dúvidas e suporte: <strong>suporte@rogeriomaciel.com.br</strong>
+        </p>
+      </div>
+
+      <div class="space-y-2">
+        <div class="flex items-center justify-center md:justify-end gap-6 font-medium text-slate-300">
+          <a href="termos.html" class="hover:text-amber-400 transition">Termos de Uso</a>
+          <a href="privacidade.html" class="hover:text-amber-400 transition">Política de Privacidade (LGPD)</a>
+        </div>
+        <p class="text-slate-600 text-center md:text-right">
+          © 2026 Rogério Maciel — Todos os direitos reservados. CNPJ: 45.187.329/0001-40.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
